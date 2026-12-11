@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Квантастика — урок, который создаёт будущее</title>
+<meta name="claude:search" content="Интерактивный лендинг-презентация онлайн-школы программирования для детей 7–17 лет. Менеджер вместе с родителями заполняет анкету, отмечает цели семьи, ребёнок проходит мини-квиз, и страница собирает персональный план обучения. Поверх страницы можно рисовать маркером. Светлая палитра с фиолетовым, тёмно-синим и лаймовым акцентами.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f5ff;--ink:#1b1640;--mut:#625d83;--sf:#fff;--ln:rgba(27,22,64,.1);--vi:#6a4ff0;--nv:#1f1b55;--li:#d4f24a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#110e2b;--ink:#f1eeff;--mut:#aaa4cf;--sf:#1c1845;--ln:rgba(255,255,255,.12);--vi:#9a86ff;--nv:#2a2468;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#110e2b;--ink:#f1eeff;--mut:#aaa4cf;--sf:#1c1845;--ln:rgba(255,255,255,.12);--vi:#9a86ff;--nv:#2a2468;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+body{margin:0;font-family:Onest,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.5;background:var(--bg) fixed;background-image:radial-gradient(40vw 40vw at 8% 18%,rgba(255,210,110,.28),transparent 70%),radial-gradient(45vw 45vw at 92% 40%,rgba(150,120,255,.24),transparent 70%),radial-gradient(40vw 40vw at 30% 88%,rgba(110,225,195,.2),transparent 70%)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--sf) 88%,transparent);backdrop-filter:blur(14px)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:16px;padding:12px 24px;background:color-mix(in srgb,var(--sf) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+.brand{display:flex;gap:12px;align-items:center;color:inherit;text-decoration:none;flex:none}
+.brand b{display:block;letter-spacing:.14em;font-size:15px;font-weight:800}
+.brand small{color:var(--mut);font-size:12px}
+nav{margin-left:auto;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.pill{flex:none;display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer}
+.pill.dk{background:var(--nv);color:#fff;border-color:transparent}
+.sw{position:relative}.sw input{position:absolute;opacity:0}
+.sw i{width:34px;height:20px;border-radius:20px;background:var(--ln);position:relative;transition:.2s}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:var(--ink);transition:.2s}
+.sw input:checked+i{background:var(--li)}.sw input:checked+i::after{left:17px;background:#1b1640}
+.sw:focus-within,:focus-visible{outline:2px solid var(--vi);outline-offset:2px}
+body.show nav a{display:none}
+.bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,#ff6b9a,#6a4ff0,#3cc8e8,#d4f24a)}
+main{position:relative}
+#cv{position:absolute;left:0;top:0;z-index:15;pointer-events:none}
+body.drawing #cv{pointer-events:auto;cursor:crosshair;touch-action:none}
+section{padding:96px 24px}
+.wrap{max-width:1180px;margin:0 auto}
+.eb{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--vi);margin:0 0 16px}
+h1,h2{font-weight:900;letter-spacing:-.05em;line-height:.98;margin:0}
+h1{font-size:clamp(46px,8.4vw,112px)}
+h2{font-size:clamp(32px,4.6vw,58px)}
+h3{margin:0 0 8px;font-size:20px;letter-spacing:-.02em}
+.caret{display:inline-block;width:.07em;height:.78em;background:var(--vi);margin-left:.08em;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{font-size:clamp(18px,2vw,22px);max-width:620px;color:var(--mut);margin:28px 0 36px}
+.btn{display:inline-flex;align-items:center;padding:16px 26px;border-radius:16px;border:0;background:var(--li);color:#1b1640;font:inherit;font-weight:800;font-size:16px;text-decoration:none;cursor:pointer;box-shadow:0 12px 30px -12px rgba(150,190,20,.8)}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.mods span{padding:6px 12px;border-radius:10px;background:var(--sf);border:1px solid var(--ln);font-size:13px;font-weight:600;color:var(--mut)}
+.hero .mods{margin-top:56px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:40px}
+.note{max-width:420px;color:var(--mut);margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.st{background:var(--sf);border:1px solid var(--ln);border-radius:22px;padding:24px}
+.st b{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:900;letter-spacing:-.04em;color:var(--vi);line-height:1.15}
+.st span{font-size:13px;color:var(--mut)}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.doc{background:var(--nv);color:#eeeaff;border-radius:22px;padding:28px}
+.doc p{margin:0;font-size:14px;opacity:.78}
+.ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:rgba(255,255,255,.12);margin-bottom:20px}
+mark{background:none;color:var(--li);font-weight:700}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:28px;padding:32px}
+.fh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+.cnt{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--vi)}
+.cnt.warn{color:#e0245e}
+.g2{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+.r3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px}
+label.f{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:700}
+input,textarea{font:inherit;font-weight:500;color:var(--ink);background:var(--bg);border:1px solid var(--ln);border-radius:14px;padding:14px 16px;width:100%}
+.q{font-weight:700;font-size:14px;margin:28px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:12px 18px;border-radius:14px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.chip[aria-pressed=true]{background:color-mix(in srgb,var(--vi) 20%,var(--sf));border-color:var(--vi);font-weight:800}
+.goals{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}
+.goal{text-align:left;font:inherit;color:var(--ink);background:var(--sf);border:2px solid var(--ln);border-radius:22px;padding:24px;cursor:pointer;position:relative;overflow:hidden}
+.goal::after{content:"";position:absolute;right:-50px;top:-50px;width:150px;height:150px;border-radius:50%;background:var(--h);filter:blur(34px);opacity:.45}
+.goal[aria-pressed=true]{border-color:var(--vi);box-shadow:0 14px 40px -20px var(--vi)}
+.goal .ic{background:color-mix(in srgb,var(--h) 28%,transparent);margin:0 0 14px}
+.goal b{display:block;color:var(--vi);font-size:17px;margin-bottom:6px}
+.goal span{font-size:14px;color:var(--mut)}
+#quiz{background:#16123d}
+#quiz .head h2,#quiz .note{color:#fff}#quiz .note{opacity:.7}
+.qbar{height:6px;border-radius:6px;background:var(--ln);overflow:hidden}
+.qbar i{display:block;height:100%;width:0;background:var(--vi);transition:width .35s}
+.qn{color:var(--vi);font-weight:800;margin:24px 0 8px}
+.qq{font-size:clamp(22px,2.6vw,32px);font-weight:800;letter-spacing:-.03em;margin:0}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.opt{display:flex;align-items:center;gap:16px;padding:24px;border-radius:20px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);font:inherit;font-size:18px;font-weight:700;text-align:left;cursor:pointer}
+.opt span{font-size:32px}.opt:hover{border-color:var(--vi)}
+.pl{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.pg{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.pg li{padding:16px;border-radius:16px;background:var(--bg)}
+.pg b{display:block}.pg span,.empty,#pq p{color:var(--mut);font-size:15px}
+.cta{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--nv);color:#fff;border-radius:28px;padding:32px}
+.cta p{margin:0;opacity:.78;max-width:560px}
+#msg{font-weight:700;color:var(--vi);min-height:1.5em}
+.tools{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;gap:6px;padding:8px;border-radius:18px;background:color-mix(in srgb,var(--sf) 92%,transparent);backdrop-filter:blur(12px);border:1px solid var(--ln);box-shadow:0 12px 40px -12px rgba(27,22,64,.35);max-width:calc(100% - 32px);overflow-x:auto}
+.tools button,.tools select{flex:none;font:inherit;font-size:13px;font-weight:700;padding:9px 12px;border-radius:12px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--li);color:#1b1640}
+.tools input{flex:none;width:40px;height:38px;padding:0;border:0;background:none;cursor:pointer}
+.dots{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:25;display:flex;flex-direction:column;gap:10px}
+.dots a{width:10px;height:10px;border-radius:10px;background:var(--ln);transition:.25s}
+.dots a.on{height:34px;background:var(--li)}
+@media (max-width:900px){.stats{grid-template-columns:1fr 1fr}.docs,.g2,.pl,.opts{grid-template-columns:1fr}.goals{grid-template-columns:1fr 1fr}.r3{grid-template-columns:1fr 1fr}.r3 label:first-child{grid-column:1/-1}.brand small,.dots{display:none}section{padding:64px 16px}.top{padding:10px 16px}}
+@media (max-width:560px){.goals{grid-template-columns:1fr}.card,.cta{padding:20px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.caret{animation:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#start"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x2="1" y2="1"><stop stop-color="#9b82ff"/><stop offset="1" stop-color="#5a3fe0"/></linearGradient></defs><path d="M19 5c-6 0-9 3-9 7-4 1-6 4-5 8 0 4 3 7 7 8 1 4 4 7 7 7z" fill="url(#lg)"/><path d="M21 5c6 0 9 3 9 7 4 1 6 4 5 8 0 4-3 7-7 8-1 4-4 7-7 7z" fill="url(#lg)" opacity=".75"/></svg><div><b>КВАНТАСТИКА</b><small>Урок, который создаёт будущее</small></div></a>
+  <nav>
+    <label class="pill sw"><input type="checkbox" id="show"><i></i>Режим показа</label>
+    <a class="pill" href="#school">О школе</a><a class="pill" href="#meet">Знакомство</a><a class="pill" href="#goals">Цели</a><a class="pill" href="#quiz">Квиз</a><a class="pill dk" href="#plan">План ребёнка</a>
+  </nav>
+  <div class="bar" id="bar"></div>
+</header>
+<main>
+<canvas id="cv"></canvas>
+<section id="start" class="hero"><div class="wrap">
+  <p class="eb">Онлайн-школа программирования для детей 7–17 лет</p>
+  <h1>Урок, который<br>создаёт будущее.<span class="caret"></span></h1>
+  <p class="lead">Научим вашего ребёнка создавать игры, сайты и приложения с нуля. За эту встречу соберём персональный план: с вашими целями и интересами ребёнка.</p>
+  <a class="btn" href="#school">Начать знакомство</a>
+  <div class="mods"><span>ScratchJr</span><span>Scratch</span><span>Minecraft</span><span>Roblox Studio</span><span>App Inventor</span><span>Blender</span><span>Unity 3D</span><span>JavaScript</span><span>Python</span><span>Unreal Engine</span></div>
+</div></section>
+<section id="school"><div class="wrap">
+  <div class="head"><div><p class="eb">— 01 / Наша школа</p><h2>Кто мы такие —<br>цифрами и документами.</h2></div><p class="note">Решение о курсе — это доверие. Поэтому вместо громких обещаний коротко о том, кто мы: цифры сети и документы, которые можно проверить ещё до оплаты.</p></div>
+  <div class="stats" id="stats"></div><div class="docs" id="docs"></div>
+</div></section>
+<section id="meet"><div class="wrap">
+  <div class="head"><div><p class="eb">— 02 / Знакомство</p><h2>Расскажите, что важно<br>именно вам.</h2></div><p class="note">Расскажите, с каким ожиданием вы пришли. Это поможет построить занятие вокруг интересов ребёнка и вопросов семьи.</p></div>
+  <div class="card">
+    <div class="fh"><h3>Давайте познакомимся</h3><span class="cnt" id="filled">Заполнено 0 из 6</span></div>
+    <div class="g2"><div>
+      <div class="r3"><label class="f">Имя ребёнка<input id="name" placeholder="Например, Лёша" autocomplete="off"></label><label class="f">Возраст<input id="age" type="number" min="5" max="18" placeholder="Например, 10"></label><label class="f">Класс<input id="grade" type="number" min="1" max="11" placeholder="Например, 4"></label></div>
+      <p class="q">Что ребёнок любит делать?</p><div class="chips" data-k="likes" data-m></div>
+    </div><div>
+      <p class="q" style="margin-top:0">Откуда вы узнали о занятии?</p><div class="chips" data-k="src"></div>
+      <p class="q">Что вам обещали или что заинтересовало в объявлении?</p><div class="chips" data-k="promo" data-m></div>
+    </div></div>
+  </div>
+</div></section>
+<section id="goals"><div class="wrap">
+  <div class="head"><div><p class="eb">— 03 / Цели семьи</p><h2>Для вас самое<br>важное?</h2></div><p class="note">Что вы хотели бы развить у ребёнка в первую очередь? Выберите до трёх пунктов: в конце занятия вернёмся к ним и покажем, какие части программы связаны с вашими целями.</p></div>
+  <div class="card"><div class="goals" id="gg"></div><p class="cnt" id="gc">Выбрано: 0 из 3</p>
+  <label class="f" style="margin-top:20px">Что для вас самое важное в обучении ребёнка?<textarea id="wish" rows="3" placeholder="Например: больше самостоятельности, помощь с математикой, осознанное использование гаджетов"></textarea></label></div>
+</div></section>
+<section id="quiz"><div class="wrap">
+  <div class="head"><div><p class="eb">— 04 / Мини-квиз</p><h2>Какой ты разработчик?</h2></div><p class="note">5 быстрых вопросов — и узнаем, с каких модулей тебе будет интереснее всего начать.</p></div>
+  <div class="card"><div class="qbar"><i id="qb"></i></div><div id="qz"></div></div>
+</div></section>
+<section id="plan"><div class="wrap">
+  <div class="head"><div><p class="eb">— 05 / Итог встречи</p><h2 id="pt">План для вашего ребёнка</h2></div><p class="note" id="pm">Заполните знакомство, цели и квиз — план соберётся сам.</p></div>
+  <div class="pl"><div class="card"><h3>Ваши цели и как курс на них работает</h3><ul class="pg" id="pg"></ul></div><div class="card" id="pq"></div></div>
+  <div class="cta"><div><h3>Бесплатный вводный урок, 60 минут</h3><p>Ребёнок сделает игру в Scratch «Догони робота» или «Фруктовый ниндзя», а вы познакомитесь с преподавателем и увидите, как проходит урок.</p></div><button class="btn" id="copy">Скопировать план для менеджера</button></div>
+  <p id="msg" role="status"></p><textarea id="sum" rows="9" hidden></textarea>
+</div></section>
+</main>
+<div class="dots" id="dots"></div>
+<div class="tools" role="toolbar" aria-label="Рисование">
+  <button data-t="pen" aria-pressed="false">✏️ Маркер</button><button data-t="er" aria-pressed="false">🧽 Ластик</button>
+  <input type="color" id="col" value="#e0245e" aria-label="Цвет">
+  <select id="sz" aria-label="Толщина"><option value="3">Тонкий</option><option value="6" selected>Средний</option><option value="14">Толстый</option></select>
+  <button id="undo">↶ Отменить</button><button id="clr">Очистить</button><button id="hide">Скрыть</button>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const st={likes:[],src:[],promo:[],goals:[],quiz:[]};
+const O={likes:['Играть','Рисовать','Конструировать','Исследовать','Придумывать истории','Пока не знает'],src:['Реклама','Школа / класс','Telegram / паблик','Рекомендация','Другое'],promo:['Пробное занятие','Бесплатное обучение','Льготные условия','Подарок / бонус','Не помню точно']};
+const G=[['🧠','Развитие мышления','Логика, системность, умение решать задачи самостоятельно','Scratch и Minecraft: алгоритмы, циклы и условия на задачах-квестах'],['💻','Гаджеты с пользой','Проводить время в гаджетах осознанно и уменьшать экранное время','App Inventor: своё приложение на телефоне вместо бесконечной ленты'],['🎯','Уверенность и самостоятельность','Доводить дела до конца, не бояться сложных задач','Собственный проект в конце каждого модуля, от идеи до готовой игры'],['📐','Помощь в школе','Алгоритмика, математика, информатика — станет проще учиться','Tinkercad и Unity: координаты, физика и математика в деле'],['🎤','Публичные выступления и коммуникабельность','Развитие soft skills для уверенного будущего','Группы до 8 человек: ребёнок показывает и объясняет свои проекты'],['🚀','Выбор будущей профессии','Осознанно определиться с направлением и сделать первые шаги заранее','Python, веб и Unity: роли разработчика игр, 3D-моделлера и веб-разработчика']];
+const H=['#a58bff','#6fb6ff','#5fdcb4','#ff9a8b','#7fc4ff','#ffb36b'];
+const Q=[['Что тебе интереснее в игре?',['🎨','Как она выглядит — герои, мир, графика'],['⚙️','Как она работает — правила и механики']],['Строишь дом в Minecraft. Что выберешь?',['🏰','Сделаю самый красивый дом на сервере'],['🤖','Сделаю робота, который построит за меня']],['Какие уроки в школе ближе?',['🎵','Рисование, музыка, литература'],['🔢','Математика, информатика, физика']],['Свободный вечер. Чем займёшься?',['✏️','Нарисую комикс или сниму видео'],['🧩','Соберу головоломку или конструктор']],['Кем ты будешь в команде разработчиков?',['🎬','Придумаю сюжет, героев и уровни'],['💻','Напишу код, чтобы всё работало']]];
+const R=[['гейм-дизайнер','Тебе важно, каким получится мир игры. Начнём с модулей, где результат видно сразу:',['Scratch','Kodu Game Lab','Blender']],['инженер-программист','Тебе интересно, как всё устроено внутри. Начнём с модулей про логику и код:',['Minecraft','JavaScript','Python']]];
+const nm=()=>$('#name').value.trim(),res=()=>R[st.quiz.filter(v=>v==1).length>=3?0:1];
+
+$('#stats').innerHTML=[[9,' лет','успешной работы школы в России'],[140,'+','школ «Квантастики» по всей стране'],[17000,'+','учеников занимаются прямо сейчас'],[0,'Сколково','резидент инновационного центра']].map(s=>`<div class="st"><b data-n="${s[0]}" data-s="${s[1]}">${s[0]?s[0].toLocaleString('ru-RU')+s[1]:s[1]}</b><span>${s[2]}</span></div>`).join('');
+$('#docs').innerHTML=[['📄','Лицензия на образовательную деятельность','Номер <mark>Л035-01298-77/02560522</mark> — открытый документ. Его можно проверить в реестре Рособрнадзора до того, как вы запишетесь на занятие.'],['🎓','Сертификация МГПУ и ФГОС','Программа соответствует федеральному стандарту, а методика сертифицирована Московским городским педагогическим университетом.'],['🏛️','Аккредитация IT-компаний','Проекты, которые ребёнок собирает на курсе, признают работодатели: на уроках дети делают то же, что и в реальных задачах индустрии.'],['📚','ОГЭ, ЕГЭ, ВПР','Программирование подтягивает логику, математику и информатику. Подготовка к проверочным идёт внутри курса.']].map(d=>`<div class="doc"><div class="ic">${d[0]}</div><h3>${d[1]}</h3><p>${d[2]}</p></div>`).join('');
+
+$$('.chips').forEach(box=>{const k=box.dataset.k,m='m' in box.dataset;O[k].forEach(t=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=t;b.setAttribute('aria-pressed','false');b.onclick=()=>{const a=st[k],i=a.indexOf(t);if(m)i<0?a.push(t):a.splice(i,1);else st[k]=i<0?[t]:[];box.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',st[k].includes(c.textContent)));upd()};box.append(b)})});
+
+G.forEach((g,i)=>{const b=document.createElement('button');b.type='button';b.className='goal';b.style.setProperty('--h',H[i]);b.setAttribute('aria-pressed','false');b.innerHTML=`<div class="ic">${g[0]}</div><b>${g[1]}</b><span>${g[2]}</span>`;b.onclick=()=>{const a=st.goals,j=a.indexOf(i);if(j>=0)a.splice(j,1);else if(a.length<3)a.push(i);else{const c=$('#gc');c.textContent='Можно выбрать до трёх целей — снимите одну, чтобы добавить новую';c.classList.add('warn');setTimeout(()=>{c.classList.remove('warn');upd()},2200);return}b.setAttribute('aria-pressed',j<0);upd()};$('#gg').append(b)});
+
+let qi=0;
+function quiz(){const box=$('#qz');$('#qb').style.width=qi/Q.length*100+'%';if(qi<Q.length){const q=Q[qi];box.innerHTML=`<p class="qn">Вопрос ${qi+1} из ${Q.length}</p><p class="qq">${qi+1}. ${q[0]}</p><div class="opts">${[1,2].map(k=>`<button class="opt" data-v="${k}"><span>${q[k][0]}</span>${q[k][1]}</button>`).join('')}</div>`;box.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{st.quiz[qi]=+o.dataset.v;qi++;quiz();upd()})}else{const r=res(),n=esc(nm());box.innerHTML=`<p class="qn">Готово!</p><p class="qq">${n?n+', ты':'Ты'} — ${r[0]}</p><p class="note" style="margin-top:12px">${r[1]}</p><div class="mods">${r[2].map(x=>`<span>${x}</span>`).join('')}</div><button class="pill" id="again" style="margin-top:24px">Пройти ещё раз</button>`;$('#again').onclick=()=>{qi=0;st.quiz=[];quiz();upd()}}}
+
+function upd(){
+  const age=$('#age').value,gr=$('#grade').value,n=nm();
+  $('#filled').textContent=`Заполнено ${[n,age,gr,st.src.length,st.likes.length,st.promo.length].filter(Boolean).length} из 6`;
+  $('#gc').textContent=`Выбрано: ${st.goals.length} из 3`;
+  $('#pt').textContent=n?`План для ${n}`:'План для вашего ребёнка';
+  const meta=[age&&age+' лет',gr&&gr+' класс',st.likes.length&&'любит: '+st.likes.join(', ').toLowerCase()].filter(Boolean).join(', ');
+  $('#pm').textContent=meta?meta[0].toUpperCase()+meta.slice(1):'Заполните знакомство, цели и квиз — план соберётся сам.';
+  $('#pg').innerHTML=st.goals.length?st.goals.map(i=>`<li><b>${G[i][0]} ${G[i][1]}</b><span>${G[i][3]}</span></li>`).join(''):'<li class="empty">Отметьте до трёх целей в разделе 03 — здесь появится, какие части программы на них работают.</li>';
+  const r=res();
+  $('#pq').innerHTML='<h3>С чего начать</h3>'+(st.quiz.length===Q.length?`<p><b style="color:var(--vi)">Профиль: ${r[0]}</b></p><p>${r[1]}</p><div class="mods">${r[2].map(x=>`<span>${x}</span>`).join('')}</div>`:'<p>Пусть ребёнок пройдёт мини-квиз в разделе 04 — подберём, с каких модулей начать.</p>');
+}
+['name','age','grade'].forEach(id=>$('#'+id).addEventListener('input',upd));
+
+function summary(){return[`Ребёнок: ${nm()||'—'}, возраст: ${$('#age').value||'—'}, класс: ${$('#grade').value||'—'}`,`Любит: ${st.likes.join(', ')||'—'}`,`Откуда узнали: ${st.src.join(', ')||'—'}`,`Обещали / заинтересовало: ${st.promo.join(', ')||'—'}`,`Цели: ${st.goals.map(i=>G[i][1]).join('; ')||'—'}`,`Комментарий: ${$('#wish').value.trim()||'—'}`,`Квиз: ${st.quiz.length===Q.length?res()[0]+', старт: '+res()[2].join(', '):'не пройден'}`].join('\n')}
+$('#copy').onclick=async()=>{const t=summary(),m=$('#msg'),s=$('#sum');try{await navigator.clipboard.writeText(t);s.hidden=true;m.textContent='План скопирован. Вставьте его в CRM или мессенджер.'}catch(e){s.value=t;s.hidden=false;s.select();m.textContent='Текст плана выделен ниже. Нажмите Ctrl+C (⌘C на Mac), чтобы скопировать.'}};
+
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();if(rm)return;$$('#stats b').forEach(b=>{const n=+b.dataset.n;if(!n)return;const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400),v=Math.round(n*(1-Math.pow(1-p,3)));b.textContent=v.toLocaleString('ru-RU')+b.dataset.s;if(p<1)requestAnimationFrame(f)})(t0)})}),{threshold:.4}).observe($('#stats'));
+
+const secs=$$('main section');
+$('#dots').innerHTML=secs.map(s=>`<a href="#${s.id}" aria-label="${s.querySelector('h1,h2').textContent}"></a>`).join('');
+const dots=$$('#dots a');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)dots.forEach((d,i)=>d.classList.toggle('on',secs[i]===e.target))}),{rootMargin:'-45% 0px -50% 0px'});secs.forEach(s=>io.observe(s));
+
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=h.scrollTop/Math.max(1,h.scrollHeight-innerHeight)*100+'%'},{passive:true});
+$('#show').onchange=e=>document.body.classList.toggle('show',e.target.checked);
+addEventListener('keydown',e=>{if(!$('#show').checked||/INPUT|TEXTAREA|SELECT|BUTTON/.test(e.target.tagName))return;const k=e.key,d=['ArrowDown','PageDown',' '].includes(k)?1:['ArrowUp','PageUp'].includes(k)?-1:0;if(!d)return;e.preventDefault();let i=secs.findIndex(s=>s.offsetTop+s.offsetHeight>scrollY+120);i=Math.max(0,Math.min(secs.length-1,i+d));secs[i].scrollIntoView({behavior:rm?'auto':'smooth'})});
+
+const cv=$('#cv'),cx=cv.getContext('2d'),main=$('main'),dpr=Math.min(devicePixelRatio||1,1.5);let tool=null,S=[],cur=null,hid=false;
+function size(){const w=main.offsetWidth,h=main.offsetHeight;cv.width=w*dpr;cv.height=h*dpr;cv.style.width=w+'px';cv.style.height=h+'px';draw()}
+function pen(s){cx.globalCompositeOperation=s.e?'destination-out':'source-over';cx.strokeStyle=s.c;cx.lineWidth=s.w;cx.lineCap=cx.lineJoin='round'}
+function draw(){cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,cv.width,cv.height);if(hid)return;S.forEach(s=>{pen(s);cx.beginPath();s.p.forEach((p,i)=>i?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1]));if(s.p.length<2)cx.lineTo(s.p[0][0]+.1,s.p[0][1]);cx.stroke()})}
+new ResizeObserver(size).observe(main);
+cv.onpointerdown=e=>{if(!tool)return;if(hid){hid=false;$('#hide').textContent='Скрыть';draw()}const w=+$('#sz').value;cur={e:tool==='er',c:$('#col').value,w:tool==='er'?w*3:w,p:[[e.offsetX,e.offsetY]]};S.push(cur);cv.setPointerCapture(e.pointerId);draw()};
+cv.onpointermove=e=>{if(!cur)return;const l=cur.p[cur.p.length-1];cur.p.push([e.offsetX,e.offsetY]);pen(cur);cx.beginPath();cx.moveTo(l[0],l[1]);cx.lineTo(e.offsetX,e.offsetY);cx.stroke()};
+cv.onpointerup=cv.onpointercancel=()=>cur=null;
+$$('[data-t]').forEach(b=>b.onclick=()=>{tool=tool===b.dataset.t?null:b.dataset.t;$$('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tool));document.body.classList.toggle('drawing',!!tool)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&tool)$(`[data-t="${tool}"]`).click()});
+$('#undo').onclick=()=>{S.pop();draw()};
+$('#clr').onclick=()=>{S=[];draw()};
+$('#hide').onclick=()=>{hid=!hid;$('#hide').textContent=hid?'Показать':'Скрыть';draw()};
+quiz();upd();
+</script>
+</body>
+</html>
